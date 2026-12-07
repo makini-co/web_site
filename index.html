@@ -64,7 +64,7 @@
   .hero .wrap { display: flex; align-items: center; gap: 48px; padding-top: 56px; padding-bottom: 96px; }
   .hero-text { flex: 1; }
   h1 {
-    margin: 0 0 24px; font-size: clamp(30px, 6.4vw, 54px); line-height: 1.32;
+    margin: 0 0 24px; font-size: clamp(30px, 6.4vw, 48px); line-height: 1.32;
     font-weight: 700; letter-spacing: .01em;
   }
   h1 em { font-style: normal; color: var(--green); }
@@ -88,6 +88,7 @@
     margin: 0 0 32px; font-size: 14px; font-weight: 700;
     letter-spacing: .14em; text-transform: uppercase; color: var(--green);
   }
+  .intro { margin: -8px 0 36px; max-width: 38em; font-size: clamp(16px, 2.2vw, 18px); }
   .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
   .card { background: var(--tint); border-radius: 18px; padding: 30px 28px; }
   .card .num { font-size: 14px; font-weight: 700; color: var(--gold); letter-spacing: .06em; }
@@ -140,24 +141,26 @@
   <section>
     <div class="wrap">
       <h2><span class="ja">目指すこと</span><span class="en">What we stand for</span></h2>
+      <p class="intro ja">牧場や<wbr>畑の<wbr>機械には、高い<wbr>物や、毎月<wbr>お金が<wbr>かかる<wbr>物が<wbr>多く<wbr>あります。Maziwa&nbsp;Lab&nbsp;は、もうけより<wbr>先に、酪農や<wbr>農業など<wbr>第一次産業で<wbr>働く<wbr>人の<wbr>負担を<wbr>減らす<wbr>ことを<wbr>考えます。日本の<wbr>農家の<wbr>目線で<wbr>機械を<wbr>つくり、いつかは<wbr>タンザニアでも、その<wbr>土地に<wbr>合った<wbr>機械を<wbr>つくります。</p>
+      <p class="intro en">Many machines for farms are expensive or come with monthly fees. We put easing the workload of people in dairy, farming and other primary industries ahead of profit. We build from the point of view of Japanese farmers, and one day we hope to make machines suited to Tanzania, too.</p>
       <div class="grid">
         <div class="card">
           <div class="num">01</div>
-          <h3><span class="ja">安く</span><span class="en">Affordable</span></h3>
-          <p class="ja">小さな<wbr>農家でも<wbr>入れやすい<wbr>値段に<wbr>します。</p>
-          <p class="en">Priced for small farms.</p>
+          <h3><span class="ja">安く・買い切り</span><span class="en">Affordable, buy once</span></h3>
+          <p class="ja">小さな<wbr>農家でも<wbr>入れやすく、毎月の<wbr>料金は<wbr>かかりません。</p>
+          <p class="en">Priced for small farms, with no monthly fees.</p>
         </div>
         <div class="card">
           <div class="num">02</div>
-          <h3><span class="ja">買い切り</span><span class="en">Buy once</span></h3>
-          <p class="ja">サブスクのような<wbr>毎月の<wbr>料金は<wbr>かかりません。</p>
-          <p class="en">No subscriptions, no monthly fees.</p>
+          <h3><span class="ja">データで楽に</span><span class="en">Easier days with data</span></h3>
+          <p class="ja">データの<wbr>力で、毎日の<wbr>仕事を<wbr>楽にします。</p>
+          <p class="en">We use data to make everyday farm work easier.</p>
         </div>
         <div class="card">
           <div class="num">03</div>
           <h3><span class="ja">長く使える</span><span class="en">Built to last</span></h3>
-          <p class="ja">壊れても<wbr>部品を<wbr>替えて、長く<wbr>使い続けられるように<wbr>つくります。</p>
-          <p class="en">Easy to repair, and made to be used for years.</p>
+          <p class="ja">壊れても<wbr>部品を<wbr>替えて、長く<wbr>使えます。</p>
+          <p class="en">Easy to repair, and made to last.</p>
         </div>
       </div>
     </div>
