@@ -1,6 +1,6 @@
 # web_site
 
-Maziwa Lab の Web サイト: <https://maziwa-lab.github.io/web_site/>
+Makini の Web サイト: <https://makini-co.github.io/web_site/>
 
 今は1ページだけ（company #36）。
 
